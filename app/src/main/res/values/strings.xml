@@ -1,5 +1,8 @@
 <resources>
-    <string name="app_name">foodDelievery</string>
+    <string name="app_name">UniBite</string>
+    <string name="brand_name">UniBite</string>
+    <string name="brand_tagline">More than an app, it\'s a menu</string>
+
     <string name="deliver">Delivery to</string>
     <string name="location">BML Munjal University</string>
     <string name="open_heading">What would you like to eat?</string>
@@ -7,24 +10,82 @@
     <string name="promotion_food_name">Southwestern Pizza</string>
     <string name="buy_now">Buy Now</string>
     <string name="recommeded">Recommended</string>
-    <string name="login">login</string>
-    <string name="email">email</string>
+
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="fullname">Full Name</string>
+    <string name="address">Address</string>
+    <string name="mobilenumber">Mobile Number</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Login to your account</string>
+    <string name="no_account">Don\'t have an account?  <b>Sign up</b></string>
+    <string name="sign_up">Sign up</string>
+    <string name="have_account">Already have an account?  <b>Login</b></string>
+    <string name="create_account">Create your account</string>
+    <string name="login_now">Login</string>
+
+    <string name="my_cart">My Cart</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="subtotal">SubTotal</string>
+    <string name="delivery_fee_label">Delivery</string>
+    <string name="total_tax_label">Total Tax</string>
+    <string name="total_label">Total</string>
+    <string name="checkout">Place Order</string>
+    <string name="empty_cart">Your cart is empty.\nAdd a dish to get started.</string>
+    <string name="empty_cart_order">Add items to your cart before placing an order.</string>
+
+    <string name="track_order">Track Order</string>
+    <string name="order_id">Order ID</string>
+    <string name="estimated_time">Estimated Time</string>
+    <string name="twenty_minutes">20 Minutes</string>
+    <string name="order_placed">Order Placed</string>
+    <string name="order_placed_desc">Your order is placed.</string>
+    <string name="food_packed">Food Packed</string>
+    <string name="food_packed_desc">Your food packaging in progress.</string>
+    <string name="shipped">Shipped</string>
+    <string name="shipped_desc">Waiting for your order to get packed.</string>
+    <string name="out_for_delivery">Out for delivery</string>
+    <string name="out_for_delivery_desc">It will reach you soon.</string>
+    <string name="delivery_man">Delivery Man</string>
+    <string name="delivery_man_name">Ramesh Kumar</string>
+    <string name="delivery_man_phone">Phone no. +91 9876543210</string>
+    <string name="call">Call</string>
+
+    <string name="profile">Profile</string>
+    <string name="phone">Phone</string>
+    <string name="change_photo">Change photo</string>
+    <string name="skip_for_now">Skip for now</string>
+
+    <string name="ai_title">UniBite AI</string>
+    <string name="ai_short">Ask AI</string>
+    <string name="ai_subtitle">Ask what to eat today</string>
+    <string name="ai_hint">Ask for a dish…</string>
+    <string name="ai_send">Send</string>
+    <string name="ai_greeting">Hi! I am UniBite AI. Tell me your mood or budget, and I will pick a dish from the menu.</string>
+    <string name="ai_thinking">Thinking…</string>
+    <string name="ai_error">I could not reach the kitchen right now. Please try again.</string>
+    <string name="ai_busy">The AI is busy right now. Please try again in a moment.</string>
+    <string name="ai_fallback_intro">The AI is busy right now. Here is a quick pick:</string>
+    <string name="menu_espresso">Espresso – Rs.59 (5 cal)</string>
+    <string name="menu_salad">Cobb Salad – Rs.69 (200 cal)</string>
+    <string name="menu_cookies">Cookies – Rs.129 (400 cal)</string>
+    <string name="menu_wings">1lb Wings – Rs.79 (1000 cal)</string>
+    <string name="menu_budget">Burger – Rs.99 or Espresso – Rs.59. Both are under Rs.100.</string>
+    <string name="menu_default">Pizza – Rs.199 (670 cal). Our best seller.</string>
+    <string name="ai_no_answer">Sorry, I have no answer for that. Please ask again.</string>
+    <string name="ai_no_key">AI key is missing. Add GEMINI_API_KEY to local.properties and rebuild.</string>
+
     <string name="item_image">Item Image</string>
     <string name="Food_name">Cheese Pizza</string>
     <string name="item_price">₹199</string>
     <string name="item_calories">670 Cal</string>
-    <string name="item_desc">Bibendum viverra vestibulum vitae nisi libero et praesent proin. Augue sed amet, tortor nulla.</string>
+    <string name="item_desc">Freshly baked with tomato, mozzarella and our house spices.</string>
     <string name="dividing_period">.</string>
     <string name="item_fat">21g</string>
     <string name="item_saturated_fat">8g</string>
     <string name="item_cart_price">₹199</string>
-    <string name="password">password</string>
-    <string name="click_to_register">click_to_register</string>
-    <string name="register">register</string>
-    <string name="click_to_login">click_to_login</string>
-    <string name="logout">logout</string>
-    <string name="fullname">fullname</string>
-    <string name="address">address\n</string>
-    <string name="mobilenumber">mobilenumber</string>
-    <string name="buttoncompleteprofile">buttoncompleteprofile</string>
 </resources>
