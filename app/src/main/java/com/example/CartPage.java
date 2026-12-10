@@ -5,15 +5,15 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
-
-import androidx.recyclerview.widget.LinearLayoutManager;
-import androidx.recyclerview.widget.RecyclerView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.fooddelievery.R;
 
@@ -31,6 +31,10 @@ public class CartPage extends AppCompatActivity {
     private TextView delivery;
     private TextView totalTax;
     private TextView totalAmt;
+    private TextView emptyCartText;
+    private TextView orderSummaryTitle;
+    private View summarySection;
+    private Button placeOrderButton;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -38,9 +42,6 @@ public class CartPage extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_cart_page2);
 
-        if (CartManager.isEmpty()) {
-            createDummyData();
-        }
         cartItems = CartManager.getItems();
 
         recyclerView = findViewById(R.id.recycler_view);
@@ -51,27 +52,19 @@ public class CartPage extends AppCompatActivity {
         delivery = findViewById(R.id.delivery);
         totalTax = findViewById(R.id.total_tax);
         totalAmt = findViewById(R.id.total_amt);
+        emptyCartText = findViewById(R.id.emptyCartText);
+        orderSummaryTitle = findViewById(R.id.textView5);
+        summarySection = findViewById(R.id.summarySection);
 
-        adapter = new CartAdapter(this, cartItems, this::updateOrderSummary);
+        placeOrderButton = findViewById(R.id.button5);
+        placeOrderButton.setOnClickListener(v -> placeOrder());
+
+        adapter = new CartAdapter(this, cartItems, this::refreshScreen);
         recyclerView.setAdapter(adapter);
-        updateOrderSummary();
+        refreshScreen();
 
-        Button backbuttoncart = findViewById(R.id.back_buttonCart);
-        Button trackorderpage = findViewById(R.id.button5);
-        trackorderpage.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(CartPage.this, TrackOrderPage.class);
-                startActivity(intent);
-                finish();
-            }
-        });
-        backbuttoncart.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                finish();
-            }
-        });
+        Button backButton = findViewById(R.id.back_buttonCart);
+        backButton.setOnClickListener(v -> finish());
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.ConstraintLayout), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
@@ -80,7 +73,38 @@ public class CartPage extends AppCompatActivity {
         });
     }
 
-    private void updateOrderSummary() {
+    @Override
+    protected void onResume() {
+        super.onResume();
+        refreshScreen();
+    }
+
+    private void placeOrder() {
+        if (CartManager.isEmpty()) {
+            Toast.makeText(this, R.string.empty_cart_order, Toast.LENGTH_SHORT).show();
+            return;
+        }
+        int total = (int) Math.round(getGrandTotal());
+        OrderManager.placeOrder(total);
+        CartManager.clear();
+        Toast.makeText(this, "Order placed: " + OrderManager.getLastOrderId(), Toast.LENGTH_SHORT).show();
+        Intent intent = new Intent(CartPage.this, TrackOrderPage.class);
+        intent.putExtra("orderId", OrderManager.getLastOrderId());
+        intent.putExtra("orderTime", OrderManager.getLastOrderTime());
+        startActivity(intent);
+        finish();
+    }
+
+    private void refreshScreen() {
+        boolean empty = CartManager.isEmpty();
+
+        recyclerView.setVisibility(empty ? View.GONE : View.VISIBLE);
+        emptyCartText.setVisibility(empty ? View.VISIBLE : View.GONE);
+        orderSummaryTitle.setVisibility(empty ? View.GONE : View.VISIBLE);
+        summarySection.setVisibility(empty ? View.GONE : View.VISIBLE);
+        placeOrderButton.setEnabled(!empty);
+        placeOrderButton.setAlpha(empty ? 0.5f : 1f);
+
         double sub = CartManager.getSubtotal();
         double del = sub > 0 ? DELIVERY_FEE : 0.0;
         double tax = sub * TAX_RATE;
@@ -92,7 +116,8 @@ public class CartPage extends AppCompatActivity {
         totalAmt.setText(String.format(Locale.getDefault(), "Rs %.2f", total));
     }
 
-    public void createDummyData() {
-        CartManager.addItem(new FoodItem(1, "Pizza", 199, "Delicious pizza with cheese and toppings.", 300, 10, 15));
+    private double getGrandTotal() {
+        double sub = CartManager.getSubtotal();
+        return sub + (sub > 0 ? DELIVERY_FEE : 0) + sub * TAX_RATE;
     }
 }
