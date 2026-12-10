@@ -22,9 +22,9 @@
 
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/CartButton"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:background="@drawable/like_background"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="@drawable/cart_background"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.956"
@@ -155,6 +155,7 @@
                 </LinearLayout>
 
                 <TextView
+                    android:id="@+id/itemDescTextView"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="@string/item_desc"
