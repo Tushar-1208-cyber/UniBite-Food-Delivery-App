@@ -134,7 +134,7 @@
         android:layout_marginEnd="24dp"
         android:layout_marginBottom="12dp"
         android:background="@drawable/card_background"
-        android:text="Track your order"
+        android:text="@string/your_orders"
         android:textColor="@color/white"
         android:textSize="15sp"
         android:textStyle="bold"
