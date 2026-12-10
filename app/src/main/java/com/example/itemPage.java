@@ -38,12 +38,15 @@ public class itemPage extends AppCompatActivity {
         String fat = intent.getStringExtra("fat");
         String saturatedFat = intent.getStringExtra("saturatedFat");
         String calories = intent.getStringExtra("calories");
+        String description = intent.getStringExtra("description");
 
         if (itemName == null) itemName = getString(R.string.Food_name);
         if (price == null) price = getString(R.string.item_price);
         if (fat == null) fat = getString(R.string.item_fat);
         if (saturatedFat == null) saturatedFat = getString(R.string.item_saturated_fat);
         if (calories == null) calories = getString(R.string.item_calories);
+        if (description == null || description.isEmpty()) description = getString(R.string.item_desc);
+        final String itemDescription = description;
 
         numericPrice = parseFirstInt(price, 199);
         numericCalories = parseFirstInt(calories, 670);
@@ -67,6 +70,7 @@ public class itemPage extends AppCompatActivity {
         fatTextView.setText(fat);
         saturatedFatTextView.setText(saturatedFat);
         caloriesTextView.setText(calories);
+        ((TextView) findViewById(R.id.itemDescTextView)).setText(itemDescription);
         FrameLayout sheet = findViewById(R.id.sheet);
 
         BottomSheetBehavior<View> bottomSheetBehavior = BottomSheetBehavior.from(sheet);
@@ -87,7 +91,7 @@ public class itemPage extends AppCompatActivity {
                         itemName.hashCode(),
                         itemName,
                         numericPrice,
-                        getString(R.string.item_desc),
+                        itemDescription,
                         numericCalories,
                         numericSaturatedFat,
                         numericFat
