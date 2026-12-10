@@ -7,11 +7,20 @@
     android:layout_height="match_parent"
     tools:context="com.example.OpeningPage">
 
-    <ImageView
+    <TextView
         android:id="@+id/imageView4"
         android:layout_width="300dp"
         android:layout_height="wrap_content"
-        android:src="@drawable/logo"
+        android:gravity="center"
+        android:fontFamily="@font/font_family"
+        android:letterSpacing="-0.02"
+        android:shadowColor="#26000000"
+        android:shadowDy="6"
+        android:shadowRadius="8"
+        android:text="@string/brand_name"
+        android:textColor="@color/brand_yellow"
+        android:textSize="46sp"
+        android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.495"
@@ -33,7 +42,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="More than just a app it's menu"
+        android:text="@string/brand_tagline"
         android:textStyle="bold"
         android:textSize="18dp"
         app:layout_constraintBottom_toBottomOf="parent"
