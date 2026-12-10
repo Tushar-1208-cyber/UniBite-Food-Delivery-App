@@ -58,6 +58,7 @@ public class recyclerview_adapter extends RecyclerView.Adapter<recyclerview_adap
                 intent.putExtra("fat", selectedItem.getFat());
                 intent.putExtra("saturatedFat", selectedItem.getSaturated_fat());
                 intent.putExtra("calories", selectedItem.getCalories());
+                intent.putExtra("description", selectedItem.getDescription());
                 context.startActivity(intent);
             }
         });
