@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "foodDelievery"
+rootProject.name = "UniBite"
 include(":app")
  
