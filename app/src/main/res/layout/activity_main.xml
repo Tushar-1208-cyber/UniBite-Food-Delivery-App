@@ -54,11 +54,46 @@
                 android:layout_marginEnd="8dp"
                 android:src="@drawable/keyboard_arrow_down" />
 
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/aiHeaderButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/yellow_bg"
+                android:minWidth="0dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="@string/ai_short"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/cartHeaderButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/circle_background"
+                android:clickable="true"
+                android:contentDescription="@string/my_cart"
+                android:focusable="true"
+                android:padding="9dp"
+                android:src="@drawable/cart"
+                android:tint="@color/white" />
+
             <ImageView
                 android:id="@+id/profilepicturemain"
-                android:layout_width="133dp"
-                android:layout_height="50dp"
-                android:layout_gravity="bottom" />
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="4dp"
+                android:layout_gravity="center_vertical"
+                android:background="@drawable/circle_background"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_person"
+                android:contentDescription="@string/profile" />
 
         </LinearLayout>
 
@@ -221,10 +256,12 @@
                 </TextView>
 
                 <Button
+                    android:id="@+id/buyNowButton"
                     android:layout_width="156dp"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="15dp"
                     android:text="@string/buy_now"
+                    android:textColor="@color/white"
                     android:background="@drawable/rounded"
                     >
 
@@ -246,6 +283,7 @@
                 android:orientation="horizontal">
 
                 <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/chipRecommended"
                     android:layout_width="130dp"
                     android:layout_height="40dp"
                     android:layout_marginTop="15dp"
@@ -254,6 +292,7 @@
                     android:background="@drawable/recommended_scroll" />
 
                 <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/chipPopular"
                     android:layout_width="130dp"
                     android:layout_height="40dp"
                     android:layout_marginTop="15dp"
@@ -262,6 +301,7 @@
                     android:background="@drawable/selected_scroll" />
 
                 <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/chipHealthy"
                     android:layout_width="130dp"
                     android:layout_height="40dp"
                     android:layout_marginTop="15dp"
@@ -270,6 +310,7 @@
                     android:background="@drawable/selected_scroll" />
 
                 <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/chipSale"
                     android:layout_width="130dp"
                     android:layout_height="40dp"
                     android:layout_marginTop="15dp"
