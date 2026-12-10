@@ -49,6 +49,7 @@ public class CartAdapter extends RecyclerView.Adapter<CartAdapter.CartViewHolder
             public void onClick(View v) {
                 int currentQuantity = item.getQuantity();
                 item.setQuantity(currentQuantity + 1);
+                CartManager.save();
                 notifyDataSetChanged();
                 if (cartChangedListener != null) {
                     cartChangedListener.onCartChanged();
@@ -69,6 +70,7 @@ public class CartAdapter extends RecyclerView.Adapter<CartAdapter.CartViewHolder
                 } else {
                     cartItems.remove(adapterPosition);
                 }
+                CartManager.save();
                 notifyDataSetChanged();
                 if (cartChangedListener != null) {
                     cartChangedListener.onCartChanged();
