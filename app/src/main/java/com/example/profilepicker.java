@@ -65,6 +65,12 @@ public class profilepicker extends AppCompatActivity {
                 openFileChooser();
             }
         });
+        findViewById(R.id.skipButton).setOnClickListener(v -> openMainPage());
+    }
+
+    private void openMainPage() {
+        startActivity(new Intent(profilepicker.this, main.class));
+        finish();
     }
 
     private void Uploadpic() {
