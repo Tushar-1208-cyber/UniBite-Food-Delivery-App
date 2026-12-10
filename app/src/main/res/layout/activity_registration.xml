@@ -8,11 +8,21 @@
     android:layout_height="match_parent"
     tools:context="com.example.Register">
 
-    <ImageView
+    <TextView
         android:id="@+id/imageView4"
         android:layout_width="300dp"
         android:layout_height="wrap_content"
-        android:src="@drawable/logo"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:fontFamily="@font/font_family"
+        android:letterSpacing="-0.02"
+        android:shadowColor="#26000000"
+        android:shadowDy="6"
+        android:shadowRadius="8"
+        android:text="@string/brand_name"
+        android:textColor="@color/brand_yellow"
+        android:textSize="42sp"
+        android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.495"
@@ -68,7 +78,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:text="Create your account"
+        android:text="@string/create_account"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"
@@ -122,12 +132,13 @@
         app:layout_constraintVertical_bias="0.514" />
 
     <com.google.android.material.textfield.TextInputEditText
-        android:id="@+id/password"
-        android:layout_width="273dp"
-        android:layout_height="60dp"
-        android:background="@drawable/edit_text_background"
-        android:elevation="15dp"
-        android:hint="Password"
+                        android:id="@+id/password"
+                android:layout_width="273dp"
+                android:layout_height="60dp"
+                android:background="@drawable/edit_text_background"
+                android:elevation="15dp"
+                android:inputType="textPassword"
+                android:hint="Password"
         android:paddingStart="20dp"
         android:textColorHint="#CD9810"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -141,7 +152,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:text="Register"
+        android:text="@string/register"
         android:textSize="25sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -169,30 +180,17 @@
         android:id="@+id/registerNow"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="12dp"
         android:gravity="center"
-        android:text="Already have an account?"
+        android:text="@string/have_account"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.33"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btn_register"
         app:layout_constraintVertical_bias="0.39" />
-
-    <TextView
-        android:id="@+id/loginNow"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:clickable="true"
-        android:focusable="true"
-        android:padding="8dp"
-        android:text="Sign up"
-        android:textStyle="bold"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.309"
-        app:layout_constraintStart_toStartOf="@+id/progressBar"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.977" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
