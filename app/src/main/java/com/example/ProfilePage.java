@@ -43,7 +43,7 @@ public class ProfilePage extends AppCompatActivity {
 
         Button trackOrderButton = findViewById(R.id.trackOrderButton);
         trackOrderButton.setOnClickListener(
-                v -> startActivity(new Intent(ProfilePage.this, TrackOrderPage.class)));
+                v -> startActivity(new Intent(ProfilePage.this, OrderHistoryPage.class)));
 
         loadProfile();
     }
@@ -51,9 +51,9 @@ public class ProfilePage extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
-        OrderManager.attach(this);
         Button trackOrderButton = findViewById(R.id.trackOrderButton);
-        trackOrderButton.setVisibility(OrderManager.hasOrder() ? View.VISIBLE : View.GONE);
+        boolean hasOrders = !OrderHistory.getAll(this).isEmpty();
+        trackOrderButton.setVisibility(hasOrders ? View.VISIBLE : View.GONE);
     }
 
     private void loadProfile() {
