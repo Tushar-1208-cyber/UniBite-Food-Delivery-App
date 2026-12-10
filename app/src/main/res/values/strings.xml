@@ -39,6 +39,9 @@
     <string name="empty_cart_order">Add items to your cart before placing an order.</string>
 
     <string name="track_order">Track Order</string>
+    <string name="order_history">Order History</string>
+    <string name="order_history_empty">No orders yet.\nYour placed orders will show here.</string>
+    <string name="your_orders">Your Orders</string>
     <string name="order_id">Order ID</string>
     <string name="estimated_time">Estimated Time</string>
     <string name="twenty_minutes">20 Minutes</string>
