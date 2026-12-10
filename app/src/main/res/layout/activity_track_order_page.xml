@@ -19,6 +19,7 @@
         app:layout_constraintVertical_bias="0.057">
 
         <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/trackBackButton"
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:background="@drawable/back"
@@ -33,7 +34,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginLeft="25dp"
-            android:text="Track Order"
+            android:text="@string/track_order"
             android:textSize="24sp"
             android:textStyle="bold" />
 
@@ -55,7 +56,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Order ID"
+        android:text="@string/order_id"
         android:translationZ="16dp"
         app:layout_constraintBottom_toBottomOf="@+id/view"
         app:layout_constraintEnd_toEndOf="parent"
@@ -67,7 +68,8 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="#ty2342"
+        android:id="@+id/orderIdText"
+        android:text="#UNI00000"
         android:textStyle="bold"
         android:translationZ="16dp"
         app:layout_constraintBottom_toBottomOf="@+id/view"
@@ -92,7 +94,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Order Placed"
+            android:text="@string/order_placed"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -105,7 +107,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="Your order is placed."
+            android:text="@string/order_placed_desc"
             android:textColor="#83878A"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -119,7 +121,8 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="10:30 am, 29 april, 2024"
+            android:id="@+id/orderTimeText"
+            android:text=""
             android:textColor="#B7B9BB"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -156,7 +159,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Shipped"
+            android:text="@string/shipped"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -169,7 +172,7 @@
             android:layout_width="153dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="Waiting for your order to get packed."
+            android:text="@string/shipped_desc"
             android:textColor="#83878A"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -232,7 +235,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Out for delivery"
+            android:text="@string/out_for_delivery"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -245,7 +248,7 @@
             android:layout_width="153dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="It will going to reach you soon."
+            android:text="@string/out_for_delivery_desc"
             android:textColor="#83878A"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -318,7 +321,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Food Packed"
+            android:text="@string/food_packed"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
@@ -331,7 +334,7 @@
             android:layout_width="153dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="Your food packaging in progress."
+            android:text="@string/food_packed_desc"
             android:textColor="#83878A"
             android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -347,7 +350,7 @@
         android:id="@+id/textView3"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="20 Minutes"
+        android:text="@string/twenty_minutes"
         android:textStyle="bold"
         android:translationZ="16dp"
         app:layout_constraintBottom_toBottomOf="@+id/view"
@@ -397,7 +400,7 @@
         android:id="@+id/textView4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Estimated Time"
+        android:text="@string/estimated_time"
         android:translationZ="16dp"
         app:layout_constraintBottom_toBottomOf="@+id/view"
         app:layout_constraintEnd_toEndOf="parent"
@@ -472,14 +475,14 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Delivery Man"
+                android:text="@string/delivery_man"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Ramesh Kumar"
+                android:text="@string/delivery_man_name"
                 android:textColor="#5E5E5E"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -487,7 +490,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Phone no. +91 9876543210"
+                android:text="@string/delivery_man_phone"
                 android:textColor="#83878A"
                 android:textSize="10sp"
                 android:textStyle="italic" />
