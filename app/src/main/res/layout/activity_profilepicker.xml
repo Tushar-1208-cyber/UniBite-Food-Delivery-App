@@ -29,4 +29,17 @@
         android:layout_gravity="center_horizontal"
         android:layout_marginTop="16dp"/>
 
+    <TextView
+        android:id="@+id/skipButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="12dp"
+        android:text="@string/skip_for_now"
+        android:textColor="@color/text_grey"
+        android:textStyle="bold" />
+
 </LinearLayout>
