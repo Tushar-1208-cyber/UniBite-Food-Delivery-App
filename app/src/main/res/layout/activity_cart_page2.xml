@@ -45,7 +45,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginLeft="25dp"
-                    android:text="My Cart"
+                    android:text="@string/my_cart"
                     android:textSize="24sp"
                     android:textStyle="bold" />
 
@@ -54,9 +54,22 @@
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/recycler_view"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="wrap_content"
                 android:layout_marginTop="15dp"
-                android:clipToPadding="false" />
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false" />
+
+            <TextView
+                android:id="@+id/emptyCartText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:gravity="center"
+                android:padding="24dp"
+                android:text="@string/empty_cart"
+                android:textColor="@color/text_grey"
+                android:textSize="16sp"
+                android:visibility="gone" />
 
 
 
@@ -65,11 +78,12 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:text="Order Summary"
+                android:text="@string/order_summary"
                 android:textColor="@color/black"
                 android:textSize="18sp"
                 android:textStyle="bold" />
             <RelativeLayout
+                android:id="@+id/summarySection"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
                 <LinearLayout
@@ -82,7 +96,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
-                        android:text="SubTotal"
+                        android:text="@string/subtotal"
                         android:layout_marginBottom="12dp"
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toTopOf="parent" />
@@ -91,7 +105,7 @@
                         android:id="@+id/textView3"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Delivery"
+                        android:text="@string/delivery_fee_label"
                         tools:layout_editor_absoluteX="16dp"
                         android:layout_marginBottom="12dp"
                         tools:layout_editor_absoluteY="53dp" />
@@ -100,7 +114,7 @@
                         android:id="@+id/textView6"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Total Tax"
+                        android:text="@string/total_tax_label"
                         tools:layout_editor_absoluteX="16dp"
                         android:layout_marginBottom="12dp"
                         tools:layout_editor_absoluteY="94dp" />
@@ -108,7 +122,7 @@
                         android:id="@+id/textView11"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Total"
+                        android:text="@string/total_label"
                         android:layout_marginBottom="12dp"
                         tools:layout_editor_absoluteX="16dp"
                         tools:layout_editor_absoluteY="141dp" />
@@ -233,8 +247,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="54dp"
                 android:background="@drawable/yellow_bg"
-                android:text="Checkout"
-                android:textSize="15sp"/>
+                android:text="@string/checkout"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
 
         </LinearLayout>
     </ScrollView>
