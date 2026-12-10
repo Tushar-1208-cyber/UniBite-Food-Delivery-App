@@ -30,6 +30,9 @@
             android:name="com.example.TrackOrderPage"
             android:exported="false" />
         <activity
+            android:name="com.example.OrderHistoryPage"
+            android:exported="false" />
+        <activity
             android:name="com.example.profilepicker"
             android:exported="false" />
         <activity
