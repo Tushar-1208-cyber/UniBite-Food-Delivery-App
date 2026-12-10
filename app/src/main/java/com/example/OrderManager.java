@@ -46,6 +46,7 @@ public final class OrderManager {
                 .format(new Date());
         lastOrderTotal = total;
         OrderStorage.save(appContext, lastOrderId, lastOrderTime, lastOrderTotal);
+        OrderHistory.add(appContext, new Order(lastOrderId, lastOrderTime, lastOrderTotal));
     }
 
     public static String getLastOrderId() {
