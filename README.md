@@ -11,6 +11,7 @@ dishes to the cart, place an order, and track the delivery.
 - Dish detail screen with price, description, calories, fat values, and an add to cart button.
 - Cart with quantity control, live subtotal, delivery fee, and tax. The cart is saved on the phone, so it stays after the app restarts.
 - "Place Order" creates an order id, clears the cart, and opens the track order screen. The order is saved on the phone and stays after a restart.
+- Order history lists every placed order. Tap an order to open its track order screen.
 - Track order screen with the real order id, order time, progress steps, and a call button for the delivery partner.
 - Profile screen with name, email, address, phone, and logout.
 - "Ask AI" chat: Gemini answers food questions and picks a dish from the menu. If the AI
@@ -66,6 +67,7 @@ GEMINI_API_KEY=your_key_here
 | Dish detail | `itemPage` |
 | Cart | `CartPage` |
 | Track order | `TrackOrderPage` |
+| Order history | `OrderHistoryPage` |
 | Profile | `ProfilePage` |
 | AI chat | `AiAssistantPage` |
 
