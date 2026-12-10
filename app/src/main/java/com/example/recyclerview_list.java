@@ -7,6 +7,7 @@ public class recyclerview_list {
     public String price;
     public String fat, saturated_fat;
     public String calories;
+    public String description = "";
 
     public recyclerview_list(Integer image,String itemName, String itemPrice, String itemFat, String saturated_Fat, String calories) {
         this.image = image;
@@ -15,6 +16,20 @@ public class recyclerview_list {
         this.fat=itemFat;
         this.saturated_fat= saturated_Fat;
         this.calories= calories;
+    }
+
+    public recyclerview_list(Integer image, String itemName, String itemPrice, String itemFat,
+                             String saturated_Fat, String calories, String description) {
+        this(image, itemName, itemPrice, itemFat, saturated_Fat, calories);
+        this.description = description;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
     }
 
     public Integer getImage() {
